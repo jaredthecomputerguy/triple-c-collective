@@ -8,7 +8,7 @@ export const Snow = () => {
   return (
     <div className="relative max-w-lg sm:max-w-3xl mx-auto sm:pb-24 md:pb-28">
       <Image
-        className="absolute top-0 w-full px-2"
+        className="absolute top-0 w-full px-2 pt-2"
         src={snowImg}
         alt="Halloween cobwebs"
       />
