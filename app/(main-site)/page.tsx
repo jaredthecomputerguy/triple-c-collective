@@ -20,6 +20,8 @@ import deliveryImg from "@/public/images/delivery.webp";
 import orderOnlineImg from "@/public/images/order-online.webp";
 import phonecallImg from "@/public/images/phonecall.webp";
 
+import { Snow } from "../_components/snow";
+
 export const metadata: Metadata = createMetadata({ title: "Home" });
 
 const NUMBER_OF_REVIEWS = 521;
@@ -56,19 +58,20 @@ export default function HomePage() {
               href="https://triplec.treez.io/onlinemenu"
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-md bg-white px-7 py-3.5 text-base font-bold text-purple-950 border border-purple-300 shadow-lg transition hover:bg-primary-purple hover:text-white">
+              className="rounded-md bg-white px-7 py-3.5 text-base font-bold text-primary-purple border border-primary-purple shadow-lg transition hover:bg-primary-purple hover:text-white">
               Shop Online Menu
             </a>
 
             <a
               href="/deals"
-              className="rounded-md border border-white/70 bg-white/10 px-7 py-3.5 text-base font-bold text-white backdrop-blur-sm transition hover:bg-white hover:text-purple-950">
+              className="rounded-md border border-white/70 bg-white/10 px-7 py-3.5 text-base font-bold text-white backdrop-blur-sm transition hover:bg-white hover:text-primary-purple">
               View Deals
             </a>
           </div>
         </div>
       </div>
       <div className="radial-gradient text-[#fefefe] relative">
+        <Snow />
         <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 py-20">
           <h2 className="text-shadow font-logo text-center text-3xl font-semibold uppercase md:text-4xl">
             Lake County&apos;s
@@ -81,7 +84,7 @@ export default function HomePage() {
               src={logo}
               loading="eager"
               unoptimized={shouldOptimize}
-              className="mx-auto w-24 rounded-lg md:w-48"
+              className="mx-auto w-36 rounded-lg md:w-48"
               alt="Triple C Collective Logo"
             />
             <div className="h-px w-36 bg-white md:w-60" />
