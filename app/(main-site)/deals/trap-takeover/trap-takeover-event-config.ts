@@ -9,11 +9,21 @@ const eventData: TrapTakeoverInput = {
   year: 2026,
   month: 12,
   day: 4,
-  featuredBrands: ["Brands coming soon..."],
+  featuredBrands: [
+    "Dompen",
+    "Koa Cannabis Co.",
+    "Geek THCX",
+    "Big Boy Dro",
+    "Together Canna Supply",
+    "Park Jams",
+    "Back Country Organics",
+    "High 90's",
+    "Hashtag",
+  ],
   flags: {
     // True flags
     featuredBrands: true,
-    flyer: false,
+    flyer: true,
     // False flags
     giftBags: true,
     freeFood: false,
