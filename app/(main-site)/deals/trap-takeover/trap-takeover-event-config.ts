@@ -8,24 +8,23 @@ const deals: IndividualDeal[] = [];
 const eventData: TrapTakeoverInput = {
   year: 2026,
   month: 12,
-  day: 4,
+  day: 11,
   featuredBrands: [
+    "Ash & Ember",
+    "Buzzed",
+    "Cannatrust",
+    "B.O.B Stash",
     "Dompen",
     "Koa Cannabis Co.",
-    "Geek THCX",
-    "Big Boy Dro",
-    "Together Canna Supply",
-    "Park Jams",
-    "Back Country Organics",
-    "High 90's",
     "Hashtag",
+    "High 90's",
   ],
   flags: {
     // True flags
     featuredBrands: true,
     flyer: true,
     // False flags
-    giftBags: true,
+    giftBags: false,
     freeFood: false,
     specialArtPromo: false,
     specialPromo: false,

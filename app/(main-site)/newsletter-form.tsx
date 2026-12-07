@@ -6,6 +6,9 @@ import { useState, type FormEvent, useRef } from "react";
 import { sendWelcomeEmailAction } from "@/lib/actions/send-welcome-email-action";
 import { useToast } from "@/lib/use-toast";
 
+const FIRST_NAME_PLACEHOLDER = "Santa";
+const LAST_NAME_PLACEHOLDER = "Claus";
+
 export function NewsletterForm() {
   const [email, setEmail] = useState("");
   const [firstName, setFirstName] = useState("");
@@ -82,7 +85,7 @@ export function NewsletterForm() {
               <input
                 id="firstName"
                 type="text"
-                placeholder="Bob"
+                placeholder={FIRST_NAME_PLACEHOLDER}
                 value={firstName}
                 onChange={(e) => setFirstName(e.target.value)}
                 className="w-full rounded-sm border-none bg-white/90 p-2 text-black placeholder:text-gray-500"
@@ -96,7 +99,7 @@ export function NewsletterForm() {
               <input
                 id="lastName"
                 type="text"
-                placeholder="Marley"
+                placeholder={LAST_NAME_PLACEHOLDER}
                 value={lastName}
                 onChange={(e) => setLastName(e.target.value)}
                 className="w-full rounded-sm border-none bg-white/90 p-2 text-black placeholder:text-gray-500"

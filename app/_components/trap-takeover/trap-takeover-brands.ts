@@ -5,6 +5,7 @@ import bigBoyDroLogo from "@/public/images/brands/big-boy-dro.jpg";
 import bobStashLogo from "@/public/images/brands/bob-stash-logo.png";
 import boxLunchLogo from "@/public/images/brands/box-lunch.webp";
 import budgetDabsLogo from "@/public/images/brands/budget-dabs.png";
+import buzzed7gBag from "@/public/images/brands/buzzed-7g-bag.png";
 import cannatrustLogo from "@/public/images/brands/cannatrust-logo.jpeg";
 import chameleonCraftLogo from "@/public/images/brands/chameleon-craft.png";
 import coffeeSupplyLogo from "@/public/images/brands/coffee-supply.png";
@@ -35,148 +36,22 @@ const getTreezMenuSearchUrlByBrand = (brandName: string) =>
 
 const BRANDS = [
   {
-    name: "Ash & Ember",
-    alt: "Ash & Ember Logo",
-    url: "https://weedmaps.com/brands/ash-ember",
-    image: ashAndEmberLogo,
-  },
-  {
     name: "Akwaaba",
     alt: "Akwaaba Logo",
     url: "https://www.akwaabafarms.com/",
     image: akwaabaLogo,
   },
   {
-    name: "Midsfactory",
-    alt: "Midsfactory Logo",
-    url: "https://www.midsfactory.com/",
-    image: midsfactoryLogo,
+    name: "And more...",
+    alt: "More brands",
+    url: "https://triplec.treez.io/onlinemenu/?customerType=ADULT",
+    image: comingSoonImage,
   },
   {
-    name: "Dompen",
-    alt: "Dompen Logo",
-    url: "https://www.dompen.co",
-    image: dompenLogo,
-  },
-  {
-    name: "Koa Cannabis Co.",
-    alt: "Koa Logo",
-    url: "https://www.koacannabis.com/",
-    image: koaLogo,
-  },
-  {
-    name: "Green River Extracts",
-    alt: "Green River Extracts Logo",
-    url: "https://www.greenriverextracts.com",
-    image: greenRiverExtractsLogo,
-  },
-  {
-    name: "Big Boy Dro",
-    alt: "Big Boy Dro Logo",
-    url: getTreezMenuSearchUrlByBrand("Big Boy Dro"),
-    image: bigBoyDroLogo,
-  },
-  {
-    name: "Jeff's Sessions",
-    alt: "Jeff's Sessions Logo",
-    url: "https://jeffssessions.com/",
-    image: jeffsSessionsLogo,
-  },
-  {
-    name: "Ronin",
-    alt: "Ronin Rosin Logo",
-    url: getTreezMenuSearchUrlByBrand("Ronin"),
-    image: roninRosinLogo,
-  },
-  {
-    name: "Coffee Supply",
-    alt: "Coffee Supply Logo",
-    url: getTreezMenuSearchUrlByBrand("Coffee Supply"),
-    image: coffeeSupplyLogo,
-  },
-  {
-    name: "Hashtag",
-    alt: "Hashtag Infused Flower",
-    url: getTreezMenuSearchUrlByBrand("Hashtag"),
-    image: hashtagLogo,
-  },
-  {
-    name: "Chameleon Craft",
-    alt: "Chameleon Craft Logo",
-    url: "https://www.chameleoncraftcannabis.com/",
-    image: chameleonCraftLogo,
-  },
-  {
-    name: "Park Jams",
-    alt: "Park Jams Gummy Pack",
-    url: getTreezMenuSearchUrlByBrand("Park Jams"),
-    image: parkJamsProductPackaging,
-  },
-  {
-    name: "High 90's",
-    alt: "High 90's Logo",
-    url: "https://high90s.com",
-    image: high90sLogo,
-  },
-  {
-    name: "Hella Mellows",
-    alt: "Hella Mellows Logo",
-    url: "https://www.thesunspotcbd.com/sacred-alchemix",
-    image: hellaMellowsLogo,
-  },
-  {
-    name: "Together Canna Supply",
-    alt: "Together Canna Supply Logo",
-    url: "https://www.instagram.com/together.canna.supply/?hl=en",
-    image: togetherCannaSupplyLogo,
-  },
-  {
-    name: "Sweetleaf Collective",
-    alt: "Sweetleaf Collective Logo",
-    url: "https://www.sweetleafcollective.org/",
-    image: sweetLeafLogo,
-  },
-  {
-    name: "Budget Dabs",
-    alt: "Budget Dabs Logo",
-    url: getTreezMenuSearchUrlByBrand("Budget Dabs"),
-    image: budgetDabsLogo,
-  },
-  {
-    name: "The Elevens",
-    alt: "The Elevens Logo",
-    url: getTreezMenuSearchUrlByBrand("The Elevens"),
-    image: elevensLogo,
-  },
-  {
-    name: "Out the Door",
-    alt: "Out the Door Logo",
-    url: getTreezMenuSearchUrlByBrand("Out the Door"),
-    image: outTheDoorLogo,
-  },
-  {
-    name: "Box Lunch",
-    alt: "Box Lunch Logo",
-    url: getTreezMenuSearchUrlByBrand("Box Lunch"),
-    image: boxLunchLogo,
-  },
-  {
-    name: "Geek THCX",
-    alt: "Geek THCX Logo",
-    url: "https://geek-thcx.com",
-    image: geekThcxLogo,
-  },
-  {
-    name: "Puffco",
-    alt: "Puffco Logo",
-    url: "https://www.puffco.com",
-    image: puffcoLogo,
-  },
-  {
-    name: "Cannatrust",
-    alt: "Cannatrust Logo",
-    url: getTreezMenuSearchUrlByBrand("Cannatrust"),
-    image: cannatrustLogo,
+    name: "Ash & Ember",
+    alt: "Ash & Ember Logo",
+    url: "https://weedmaps.com/brands/ash-ember",
+    image: ashAndEmberLogo,
   },
   {
     name: "B.O.B Stash",
@@ -185,29 +60,160 @@ const BRANDS = [
     image: bobStashLogo,
   },
   {
-    name: "Hypnotic",
-    alt: "Hypnotic 1g Hash Infused All-in-one",
-    url: getTreezMenuSearchUrlByBrand("Hypnotic"),
-    image: hypnoticBag,
-  },
-  {
     name: "Back Country Organics",
     alt: "Back Country Organics Flower 3.5g Jar",
     url: getTreezMenuSearchUrlByBrand("Back Country Organics"),
     image: backCountryOrganicsJar,
   },
-  /* --- Placeholders --- */
   {
-    name: "And more...",
-    alt: "More brands",
-    url: "https://triplec.treez.io/onlinemenu/?customerType=ADULT",
-    image: comingSoonImage,
+    name: "Big Boy Dro",
+    alt: "Big Boy Dro Logo",
+    url: getTreezMenuSearchUrlByBrand("Big Boy Dro"),
+    image: bigBoyDroLogo,
+  },
+  {
+    name: "Box Lunch",
+    alt: "Box Lunch Logo",
+    url: getTreezMenuSearchUrlByBrand("Box Lunch"),
+    image: boxLunchLogo,
   },
   {
     name: "Brands coming soon...",
     alt: "Brands coming soon",
     url: "https://triplec.treez.io/onlinemenu/?customerType=ADULT",
     image: comingSoonImage,
+  },
+  {
+    name: "Budget Dabs",
+    alt: "Budget Dabs Logo",
+    url: getTreezMenuSearchUrlByBrand("Budget Dabs"),
+    image: budgetDabsLogo,
+  },
+  {
+    name: "Buzzed",
+    alt: "Buzzed 7g Cannabis Flower Bag",
+    url: getTreezMenuSearchUrlByBrand("Buzzed"),
+    image: buzzed7gBag,
+  },
+  {
+    name: "Cannatrust",
+    alt: "Cannatrust Logo",
+    url: getTreezMenuSearchUrlByBrand("Cannatrust"),
+    image: cannatrustLogo,
+  },
+  {
+    name: "Chameleon Craft",
+    alt: "Chameleon Craft Logo",
+    url: "https://www.chameleoncraftcannabis.com/",
+    image: chameleonCraftLogo,
+  },
+  {
+    name: "Coffee Supply",
+    alt: "Coffee Supply Logo",
+    url: getTreezMenuSearchUrlByBrand("Coffee Supply"),
+    image: coffeeSupplyLogo,
+  },
+  {
+    name: "Dompen",
+    alt: "Dompen Logo",
+    url: "https://www.dompen.co",
+    image: dompenLogo,
+  },
+  {
+    name: "Geek THCX",
+    alt: "Geek THCX Logo",
+    url: "https://geek-thcx.com",
+    image: geekThcxLogo,
+  },
+  {
+    name: "Green River Extracts",
+    alt: "Green River Extracts Logo",
+    url: "https://www.greenriverextracts.com",
+    image: greenRiverExtractsLogo,
+  },
+  {
+    name: "Hashtag",
+    alt: "Hashtag Infused Flower",
+    url: getTreezMenuSearchUrlByBrand("Hashtag"),
+    image: hashtagLogo,
+  },
+  {
+    name: "Hella Mellows",
+    alt: "Hella Mellows Logo",
+    url: "https://www.thesunspotcbd.com/sacred-alchemix",
+    image: hellaMellowsLogo,
+  },
+  {
+    name: "High 90's",
+    alt: "High 90's Logo",
+    url: "https://high90s.com",
+    image: high90sLogo,
+  },
+  {
+    name: "Hypnotic",
+    alt: "Hypnotic 1g Hash Infused All-in-one",
+    url: getTreezMenuSearchUrlByBrand("Hypnotic"),
+    image: hypnoticBag,
+  },
+  {
+    name: "Jeff's Sessions",
+    alt: "Jeff's Sessions Logo",
+    url: "https://jeffssessions.com/",
+    image: jeffsSessionsLogo,
+  },
+  {
+    name: "Koa Cannabis Co.",
+    alt: "Koa Logo",
+    url: "https://www.koacannabis.com/",
+    image: koaLogo,
+  },
+  {
+    name: "Midsfactory",
+    alt: "Midsfactory Logo",
+    url: "https://www.midsfactory.com/",
+    image: midsfactoryLogo,
+  },
+  {
+    name: "Out the Door",
+    alt: "Out the Door Logo",
+    url: getTreezMenuSearchUrlByBrand("Out the Door"),
+    image: outTheDoorLogo,
+  },
+  {
+    name: "Park Jams",
+    alt: "Park Jams Gummy Pack",
+    url: getTreezMenuSearchUrlByBrand("Park Jams"),
+    image: parkJamsProductPackaging,
+  },
+  {
+    name: "Puffco",
+    alt: "Puffco Logo",
+    url: "https://www.puffco.com",
+    image: puffcoLogo,
+  },
+  {
+    name: "Ronin",
+    alt: "Ronin Rosin Logo",
+    url: getTreezMenuSearchUrlByBrand("Ronin"),
+    image: roninRosinLogo,
+  },
+  {
+    name: "Sweetleaf Collective",
+    alt: "Sweetleaf Collective Logo",
+    url: "https://www.sweetleafcollective.org/",
+    image: sweetLeafLogo,
+  },
+  {
+    name: "The Elevens",
+    alt: "The Elevens Logo",
+    url: getTreezMenuSearchUrlByBrand("The Elevens"),
+    image: elevensLogo,
+  },
+  {
+    name: "Together Canna Supply",
+    alt: "Together Canna Supply Logo",
+    url: "https://www.instagram.com/together.canna.supply/?hl=en",
+    image: togetherCannaSupplyLogo,
   },
 ] as const;
 
