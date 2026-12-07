@@ -1,7 +1,7 @@
 import type { StaticImageData } from "next/image";
 import { match, P } from "ts-pattern";
 
-import christmasLogoImg from "@/public/images/christmas/logo.gif";
+import christmasLogoImg from "@/public/images/christmas/animated-logo.webp";
 import halloweenHeaderImg from "@/public/images/halloween-store.png";
 import headerImg from "@/public/images/interior-shop.jpg";
 import christmasHeaderImg from "@/public/images/interior-shop.jpg";
@@ -41,6 +41,8 @@ export const getHeaderAndLogoImages = (opts?: {
   const today = new Date();
   const month = today.getMonth();
   const day = today.getDate();
+
+  const unoptimizedFileExtensions = [".gif", ".svg", ".ico", ".bmp"];
 
   let images: Omit<LogoAndHeaderImageInfo, "shouldOptimize"> = {
     header: headerImg,
@@ -98,7 +100,8 @@ export const getHeaderAndLogoImages = (opts?: {
 
   return {
     ...images,
-    shouldOptimize:
-      !images.logo.src.endsWith(".gif") && !images.logo.src.endsWith(".svg"),
+    shouldOptimize: unoptimizedFileExtensions.some((ext) =>
+      images.logo.src.endsWith(ext),
+    ),
   };
 };

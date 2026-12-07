@@ -12,6 +12,7 @@ import { BrandCarousel } from "@/app/_components/brand-carousel";
 import { Button } from "@/app/_components/button";
 import { StoreIcon } from "@/app/_components/icons/store";
 import { ReviewCards } from "@/app/_components/review-card";
+import { Snow } from "@/app/_components/snow";
 import { StarRating } from "@/app/_components/star-rating";
 import { createMetadata } from "@/lib/metadata";
 import { getHeaderAndLogoImages } from "@/lib/utils/client";
@@ -19,8 +20,6 @@ import dccLogoImg from "@/public/images/dcc-logo.png";
 import deliveryImg from "@/public/images/delivery.webp";
 import orderOnlineImg from "@/public/images/order-online.webp";
 import phonecallImg from "@/public/images/phonecall.webp";
-
-import { Snow } from "../_components/snow";
 
 export const metadata: Metadata = createMetadata({ title: "Home" });
 
@@ -39,6 +38,7 @@ export default function HomePage() {
           src={header}
           alt="Triple C Collective Storefront"
           priority
+          placeholder="blur"
         />
 
         <div className="absolute inset-0 bg-black/65" />
