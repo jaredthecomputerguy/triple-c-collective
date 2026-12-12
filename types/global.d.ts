@@ -71,8 +71,8 @@ declare global {
   type IndividualDeal = {
     /** The name of the brand */
     brand: string;
-    /** Type of deal, for example: "BOGO" or "B2G1" or "50% off" */
-    dealType: "Buy One, Get One" | "Buy Two, Get One";
+    /** Type of deal, for example: "BOGO" or "B2G1" or "50% off", etc. */
+    dealType: "Buy One, Get One" | "Buy Two, Get One" | "50% Off";
     /** The description of the deal */
     description: string;
     /** The deal product category */
