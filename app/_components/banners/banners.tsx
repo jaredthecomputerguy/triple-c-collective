@@ -50,18 +50,18 @@ const bannerConfig = [
   generateBanner({ Component: GenericBanner }),
   generateBanner({
     Component: TrapTakeoverBanner,
-    active: false,
+    active: true,
     order: Order.Second,
     props: {
       bannerText: "Trap Takeover Sale",
       bannerSubText: `${trapTakeoverEvent.dateString} | 12-6PM`,
-      today: false,
+      today: true,
       mini: false,
     },
   }),
   generateBanner({
     Component: StiiizyBanner,
-    active: true,
+    active: false,
     order: Order.First,
   }),
   generateBanner({ Component: CloneBanner }),
