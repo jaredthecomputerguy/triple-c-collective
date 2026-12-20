@@ -10,6 +10,7 @@ const eventData: TrapTakeoverInput = {
   month: 12,
   day: 24,
   featuredBrands: [
+    "Akwaaba",
     "Dompen",
     "Koa Cannabis Co.",
     "Ash & Ember",
