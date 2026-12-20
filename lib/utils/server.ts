@@ -91,7 +91,12 @@ function diffToDHMS(
 /** Remaining time until next Friday (this/next month) at 12:00 local */
 export function getTimeRemainingUntilNextFriday(
   nowInput: Temporal.ZonedDateTime | Date,
-  opts?: { timeZone?: string; hour?: number; minute?: number },
+  opts?: {
+    timeZone?: string;
+    hour?: number;
+    minute?: number;
+    dayOfWeek?: number;
+  },
 ): TimeRemainingUntilDate {
   const tz = opts?.timeZone ?? Temporal.Now.timeZoneId();
   const hour = opts?.hour ?? 12;
@@ -109,7 +114,14 @@ export function getTimeRemainingUntilNextFriday(
     };
   }
 
-  const FRIDAY = 5;
+  let FRIDAY: number;
+
+  if (opts?.dayOfWeek) {
+    FRIDAY = opts.dayOfWeek;
+  } else {
+    FRIDAY = 5;
+  }
+
   const daysUntilFriday = (FRIDAY - now.dayOfWeek + 7) % 7;
 
   let target = now.add({ days: daysUntilFriday }).with({

@@ -8,14 +8,16 @@ const deals: IndividualDeal[] = [];
 const eventData: TrapTakeoverInput = {
   year: 2026,
   month: 12,
-  day: 18,
+  day: 24,
   featuredBrands: [
-    "High 90's",
-    "Jeff's Sessions",
-    "Hashtag",
-    "Back Country Organics",
+    "Dompen",
+    "Koa Cannabis Co.",
+    "Ash & Ember",
+    "Buzzed",
+    "B.O.B Stash",
     "Together Canna Supply",
-    "Park Jams",
+    "Hashtag",
+    "High 90's",
   ],
   flags: {
     // True flags
