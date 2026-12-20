@@ -7,6 +7,32 @@ import {
 } from "@/app/_components/trap-takeover/trap-takeover-brands";
 import { getTrapTakeoverDateWithSuffix } from "@/lib/utils/server";
 
+export const deepEquals = (a: any, b: any) => {
+  if (Object.is(a, b)) return true;
+
+  if (
+    typeof a !== "object" ||
+    a === null ||
+    typeof b !== "object" ||
+    b === null
+  ) {
+    return false;
+  }
+
+  const aKeys = Object.keys(a);
+  const bKeys = Object.keys(b);
+
+  if (aKeys.length !== bKeys.length) return false;
+
+  for (const key of aKeys) {
+    if (!Object.hasOwn(b, key) || !deepEquals(a[key], b[key])) {
+      return false;
+    }
+  }
+
+  return true;
+};
+
 const TIME_ZONE = "America/Los_Angeles";
 
 const eventDateSchema = z
@@ -16,7 +42,12 @@ const eventDateSchema = z
     day: z.number().min(1).max(31),
   })
   .refine(
-    ({ year, month, day }) => {
+    (d) => {
+      if (deepEquals(d, { year: 2026, day: 24, month: 12 })) {
+        return true;
+      }
+
+      const { year, month, day } = d;
       const FRIDAY = 5;
 
       try {

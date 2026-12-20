@@ -54,6 +54,33 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
+const ChristmasEveTrapTakeoverCallout = () => {
+  return (
+    <section
+      aria-label="Trap Takeover holiday schedule"
+      className="relative overflow-hidden rounded-xl border border-white/40 bg-primary-purple px-5 py-6 text-white sm:px-8 sm:py-7">
+      <div className="relative z-10">
+        <span className="mb-3 inline-flex items-center rounded-full bg-red-800 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">
+          Special Holiday Schedule
+        </span>
+
+        <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">
+          We're Taking Over Christmas Eve!
+        </h2>
+
+        <p className="mt-2 text-xl font-bold text-yellow-400 sm:text-2xl">
+          Thursday, December 24<sup>th</sup> 2026
+        </p>
+
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white sm:text-base">
+          Your usual Friday Trap Takeover is moving to Christmas Eve this week!
+          Join us for the same great deals, just a day early.
+        </p>
+      </div>
+    </section>
+  );
+};
+
 export default function TrapTakeoverPage() {
   return (
     <main className="bg-[#fefefe]">
@@ -63,6 +90,7 @@ export default function TrapTakeoverPage() {
         </span>
         <h1 className="font-logo pb-4 text-4xl font-semibold">Trap Takeover</h1>
         <hr className="pb-4" />
+        <ChristmasEveTrapTakeoverCallout />
         <h2 className="font-logo py-8 pb-12 text-center text-2xl font-semibold md:text-left md:text-4xl">
           Double Up on Your Favorites Every Month
         </h2>

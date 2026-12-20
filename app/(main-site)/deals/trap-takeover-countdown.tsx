@@ -24,8 +24,13 @@ export const TrapTakeoverCountdown = ({
   });
 
   useEffect(() => {
+    // TODO: Remove me after this week
     const interval = setInterval(() => {
-      setTimeRemaining(getTimeRemainingUntilNextFriday(new Date()));
+      setTimeRemaining(
+        getTimeRemainingUntilNextFriday(new Date(), {
+          dayOfWeek: 4,
+        }),
+      );
     }, 100);
 
     return () => clearInterval(interval);
