@@ -6,21 +6,10 @@ import {
 const deals: IndividualDeal[] = [];
 
 const eventData: TrapTakeoverInput = {
-  year: 2026,
-  month: 12,
-  day: 24,
-  featuredBrands: [
-    "Akwaaba",
-    "Back Country Organics",
-    "Dompen",
-    "Koa Cannabis Co.",
-    "Ash & Ember",
-    "Buzzed",
-    "B.O.B Stash",
-    "Together Canna Supply",
-    "Hashtag",
-    "High 90's",
-  ],
+  year: 2027,
+  month: 1,
+  day: 1,
+  featuredBrands: ["Brands coming soon..."],
   flags: {
     // True flags
     featuredBrands: true,
