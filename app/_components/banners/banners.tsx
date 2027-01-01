@@ -55,7 +55,7 @@ const bannerConfig = [
     props: {
       bannerText: "Trap Takeover Sale",
       bannerSubText: `${trapTakeoverEvent.dateString} | 12-6PM`,
-      today: false,
+      today: true,
       mini: false,
     },
   }),
